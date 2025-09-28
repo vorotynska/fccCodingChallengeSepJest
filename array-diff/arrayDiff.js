@@ -8,5 +8,9 @@ function arrayDiff(arr1, arr2) {
     return [...diff(a, b), ...diff(b, a)].sort((x, y) => x.localeCompare(y));
 }
 
-console.log(arrayDiff(["apple", "banana", "cherry"], ["apple", "banana"])); // return ["cherry"]
+module.exports = {
+    arrayDiff
+};
+
+
 console.log(arrayDiff(["one", "two", "three", "four", "six"], ["one", "three", "eight"])); // return ["eight", "four", "six", "two"]
